@@ -3,7 +3,7 @@ import Abstract.General
  * @author Alegrarsio gifta
  * The BasicMatrix Class provides the sets of function to do basic matrix operation
 **/
-class BasicMatrix, Exportable{
+class BasicMatrix<T>, Exportable{
 
     /**
      * the basic constructor on basic matrix is also an array 

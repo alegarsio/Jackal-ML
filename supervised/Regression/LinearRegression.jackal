@@ -15,6 +15,7 @@ class LinearRegression  {
         return this
     }
 
+    @parallel
     func predict(newData) {
         let results = []
         for (let i = 0; i < len(newData); i = i + 1) {

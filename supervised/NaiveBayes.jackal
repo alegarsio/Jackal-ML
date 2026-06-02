@@ -12,10 +12,11 @@ class NaiveBayes implements SuperVised {
         this.modelPtr = __nb_fit(
             dataSetObject.getData(),
             dataSetObject.getLabels()
-        );
+        )
         return this;
     }
 
+    @parallel
     func predict(newData) {
         let results = [];
         for (let i = 0; i < len(newData); i = i + 1) {

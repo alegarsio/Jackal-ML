@@ -2,17 +2,18 @@ import Data.DataSet
 import Numeric.Matrix.BasicMatrix
 import Processor.PreProcessor
 import Loader.csv
-import Tensors.BasicTensor
+// import Tensors.BasicTensor
 
 /**
  * Forward Declaration from JkLearn/Data
-**/
+// **/
+@final 
+class Data : DataSet {}
 @final
-class Data extends DataSet {}
+class Matrix : BasicMatrix {}
 @final
-class Matrix extends BasicMatrix {}
+class Process : PreProcessor {}
 @final
-class Process extends PreProcessor {}
-@final
-class LoadCsv extends Csv {}
+class LoadCsv : Csv {}
+
 // class Tensor extends BasicTensor<T> {}
